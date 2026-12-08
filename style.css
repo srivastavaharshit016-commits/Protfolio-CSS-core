@@ -1,0 +1,253 @@
+
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f4f4f4;
+    color: #222;
+    line-height: 1.6;
+}
+
+/* Header Styling */
+header {
+    background-color: #0754ad;
+    color: white;
+    text-align: center;
+    padding: 18px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+header h1 {
+    font-size: 28px;
+    margin-bottom: 5px;
+}
+
+/* Navigation Styling */
+nav a {
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    padding: 8px 15px;
+    margin: 3px;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background-color: #063b7a;
+}
+
+/* Section Styling */
+section {
+    max-width: 1000px;
+    margin: auto;
+    padding: 45px 20px;
+    text-align: center;
+}
+
+section h2 {
+    color: #0754ad;
+    margin-bottom: 25px;
+    font-size: 25px;
+}
+
+/* About Section */
+.profile-img {
+    width: 220px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid #c9ddfa;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+#about p {
+    max-width: 650px;
+    margin: 20px auto 0;
+}
+
+/* Horizontal Line */
+hr {
+    max-width: 1000px;
+    margin: auto;
+    border: none;
+    border-top: 3px solid #ccc;
+}
+
+/* Skills Table */
+table {
+    width: 65%;
+    margin: auto;
+    border-collapse: collapse;
+    background-color: white;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+th, td {
+    border: 1px solid #0754ad;
+    padding: 12px;
+    text-align: center;
+}
+
+th {
+    background-color: #0754ad;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background-color: #e6efff;
+}
+
+/* Projects Section */
+.project-card {
+    max-width: 600px;
+    margin: 15px auto;
+    padding: 25px;
+    background-color: white;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+}
+
+.project-card h3 {
+    color: #0754ad;
+    margin-bottom: 10px;
+}
+
+/* Contact Form */
+form {
+    max-width: 600px;
+    margin: auto;
+    background-color: white;
+    border: 1px solid #0754ad;
+    padding: 15px;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 120px 1fr;
+    align-items: center;
+    border-bottom: 1px solid #ddd;
+}
+
+.form-row label {
+    text-align: left;
+    padding: 12px;
+    font-weight: 500;
+}
+
+input, textarea {
+    width: 95%;
+    padding: 10px;
+    margin: 8px;
+    border: 1px solid #aaa;
+    border-radius: 4px;
+    font-family: inherit;
+}
+
+textarea {
+    min-height: 75px;
+    resize: vertical;
+}
+
+/* Button Styling */
+button {
+    display: block;
+    width: 150px;
+    margin: 15px auto 5px;
+    padding: 10px;
+    background-color: #0754ad;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #063b7a;
+}
+
+/* Footer */
+footer {
+    background-color: #0754ad;
+    color: white;
+    text-align: center;
+    padding: 18px;
+    margin-top: 20px;
+}
+
+/* Back To Top Button */
+.back-to-top {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    background-color: #0754ad;
+    color: white;
+    padding: 10px 15px;
+    text-decoration: none;
+    border-radius: 5px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+    transition: 0.3s;
+}
+
+.back-to-top:hover {
+    background-color: #063b7a;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+
+    header h1 {
+        font-size: 22px;
+    }
+
+    nav a {
+        padding: 6px 8px;
+        font-size: 12px;
+    }
+
+    section {
+        padding: 30px 12px;
+    }
+
+    .profile-img {
+        width: 180px;
+        height: 180px;
+    }
+
+    table {
+        width: 100%;
+    }
+
+    .form-row {
+        grid-template-columns: 90px 1fr;
+    }
+
+    .back-to-top {
+        right: 10px;
+        bottom: 10px;
+        font-size: 12px;
+    }
+}
